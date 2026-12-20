@@ -17,10 +17,10 @@
     "test": "bats tests/"
   },
   "devDependencies": {
-    "@johnnymorganz/stylua-bin": "2.6.0",
+    "@johnnymorganz/stylua-bin": "2.7.0",
     "husky": "9.1.7",
-    "lint-staged": "17.6.0",
-    "prettier": "3.9.10",
+    "lint-staged": "17.7.0",
+    "prettier": "3.10.3",
     "prettier-plugin-sh": "0.20.2"
   },
   "lint-staged": {
